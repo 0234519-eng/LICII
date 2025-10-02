@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <!--
+  LICII • Laboratorio de Investigación en Comercio Internacional e Inversiones
+  Landing page de 1 solo archivo. Sin dependencias. Apta para incrustar en CMS universitario o publicar estática.
+  
+  Personaliza:
+  1) Cambia los textos marcados con TODO.
+  2) Reemplaza # con enlaces reales (YouTube, Notion, Google Calendar/ICS, correo, WhatsApp).
+  3) Para publicar: basta subir este archivo a cualquier hosting estático (GitHub Pages, Netlify Drop, Vercel, o carpeta del CMS).
+  
+  Accesibilidad:
+  - Contraste AA, navegación por teclado, etiquetas aria, saltos a contenido.
+  - Tipografías del sistema para compatibilidad.
+  -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LICII • Laboratorio de Investigación en Comercio Internacional e Inversiones</title>
+  <meta name="description" content="Apertura del Laboratorio de Investigación en Comercio Internacional e Inversiones (LICII). Investigación aplicada sobre impactos en México.">
+  <meta name="theme-color" content="#0a2540">
+  <style>
+    :root{
+      --bg: #ffffff;
+      --ink: #0a2540;       /* azul sobrio tipo ONU */
+      --muted:#5b7083;      /* gris azulado */
+      --accent:#0077b6;     /* acento moderado */
+      --line:#e6eef5;
+      --card:#f7fbff;
+      --ok:#0a7f4f;
+      --warn:#a15400;
+      --radius:16px;
+    }
+    html,body{height:100%}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;line-height:1.55;color:var(--ink);background:var(--bg)}
+    .container{max-width:1100px;margin-inline:auto;padding:clamp(16px,2vw,24px)}
+    a{color:var(--accent);text-decoration:none}
+    a:focus,a:hover{text-decoration:underline}
+    .btn{display:inline-block;padding:.8rem 1rem;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;border:2px solid var(--ink)}
+    .btn.secondary{background:#fff;color:var(--ink)}
+    .btn:focus{outline:3px solid #99caff;outline-offset:2px}
+    header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:saturate(180%) blur(6px);border-bottom:1px solid var(--line);z-index:50}
+    nav{display:flex;align-items:center;gap:12px;justify-content:space-between}
+    nav .logo{display:flex;align-items:center;gap:10px;font-weight:800}
+    nav ul{display:flex;gap:14px;list-style:none;padding:0;margin:0;flex-wrap:wrap}
+    nav a{padding:10px 8px;border-radius:8px}
+    nav a:focus{outline:2px solid #99caff}
+    .skip{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip:focus{left:8px;top:8px;width:auto;height:auto;background:#fff;padding:8px 12px;border:2px solid var(--ink);border-radius:8px}
+    .hero{padding:56px 0}
+    .hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px}
+    @media (max-width:860px){.hero .grid{grid-template-columns:1fr}}
+    h1{font-size:clamp(28px,4.2vw,44px);line-height:1.15;margin:8px 0 14px}
+    h2{font-size:clamp(22px,3.2vw,30px);margin:0 0 12px}
+    p.lead{font-size:clamp(16px,2.2vw,18px);color:var(--muted);margin:0 0 18px}
+    .heroCard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;background:#eef6ff;border:1px solid #cfe6ff;color:#074b7a;font-weight:600;font-size:14px}
+    .section{padding:36px 0;border-top:1px solid var(--line)}
+    .cols{display:grid;gap:18px;grid-template-columns:repeat(3,1fr)}
+    @media (max-width:920px){.cols{grid-template-columns:1fr}}
+    .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+    .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+    .kpi strong{font-size:22px}
+    .videoGrid{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
+    @media (max-width:920px){.videoGrid{grid-template-columns:1fr}}
+    .ratio{position:relative;width:100%;padding-bottom:56.25%;border-radius:12px;overflow:hidden;background:#000}
+    .ratio iframe,.ratio img{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .timeline{display:grid;gap:12px}
+    .titem{display:grid;gap:6px;border-left:3px solid var(--accent);padding-left:12px}
+    .titem time{font-weight:700;color:var(--muted)}
+    footer{padding:28px 0;border-top:1px solid var(--line);background:#fafcff}
+    .badge{font-size:12px;background:#ecfdf5;color:var(--ok);border:1px solid #bbf7d0;border-radius:999px;padding:4px 8px}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"ResearchProject",
+    "name":"Laboratorio de Investigación en Comercio Internacional e Inversiones (LICII)",
+    "description":"Laboratorio enfocado en impactos de comercio e inversiones en México, con alcance internacional.",
+    "areaServed":"MX",
+    "url":"https://example.edu/licii",
+    "contactPoint":{
+      "@type":"ContactPoint",
+      "contactType":"Información",
+      "email":"licii@up.edu.mx"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header role="banner">
+    <div class="container">
+      <nav aria-label="principal">
+        <div class="logo" aria-label="LICII">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M6 14c2.5-1.5 4-4 6-4s3.5 2.5 6 4" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          <span>LICII</span>
+        </div>
+        <ul>
+          <li><a href="#sobre">Qué es</a></li>
+          <li><a href="#ejes">Ejes</a></li>
+          <li><a href="#videos">Videos</a></li>
+          <li><a href="#agenda">Agenda</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="container grid">
+        <div>
+          <span class="pill" aria-label="estado de apertura">Apertura • 13 de noviembre</span>
+          <h1>Laboratorio de Investigación en Comercio Internacional e Inversiones</h1>
+          <p class="lead">Investigación aplicada sobre los impactos del comercio y la IED en México. Evidencia, datos abiertos y transferencia de conocimiento para política pública y sector privado.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+            <a class="btn" href="#contacto">Sumarte o colaborar</a>
+            <a class="btn secondary" href="#agenda">Ver agenda</a>
+          </div>
+          <div style="margin-top:12px" aria-live="polite"><span class="badge">Accesible</span> <span class="badge">Formato ligero</span> <span class="badge">Integrable en CMS</span></div>
+        </div>
+        <div class="heroCard" role="complementary" aria-label="resumen">
+          <h2 style="margin-top:0">Objetivo</h2>
+          <p>Generar evidencia rigurosa y útil sobre cómo el comercio internacional y las inversiones inciden en desarrollo regional, empleo, productividad y sostenibilidad en México.</p>
+          <div class="kpis" aria-label="indicadores">
+            <div class="kpi"><strong>4</strong><div>líneas</div></div>
+            <div class="kpi"><strong>12+</strong><div>colaboradores</div></div>
+            <div class="kpi"><strong>MX</strong><div>foco territorial</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section">
+      <div class="container cols">
+        <article class="card" aria-labelledby="quees">
+          <h2 id="quees">Qué es el LICII</h2>
+          <p>El LICII es un laboratorio académico que integra docencia, investigación y vinculación para analizar los efectos del comercio y la inversión extranjera directa en México, con perspectiva internacional y enfoque en impactos locales.</p>
+        </article>
+        <article class="card" aria-labelledby="composicion">
+          <h2 id="composicion">Partes integradas</h2>
+          <ul>
+            <li>Unidad de <strong>Datos y Métodos</strong> (cuantitativo y cualitativo)</li>
+            <li>Unidad de <strong>Política y Regulación</strong></li>
+            <li>Unidad de <strong>Empresas y Sectores</strong></li>
+            <li>Unidad de <strong>Difusión y Transferencia</strong></li>
+          </ul>
+        </article>
+        <article class="card" aria-labelledby="formatos">
+          <h2 id="formatos">Formatos</h2>
+          <ul>
+            <li>Notas técnicas y policy briefs</li>
+            <li>Bases y tableros abiertos</li>
+            <li>Seminarios y masterclasses</li>
+            <li>Colaboración con gobierno, academia y empresas</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="ejes" class="section">
+      <div class="container">
+        <h2>Líneas de investigación</h2>
+        <div class="cols">
+          <div class="card">
+            <h3>Impacto regional</h3>
+            <p>Encadenamientos productivos, empleo, salarios, educación y pobreza a nivel estatal y municipal.</p>
+          </div>
+          <div class="card">
+            <h3>Inversión y sostenibilidad</h3>
+            <p>IED, nearshoring, infraestructura, energía y estándares ESG con foco en México.</p>
+          </div>
+          <div class="card">
+            <h3>Competitividad y pymes</h3>
+            <p>Productividad, financiamiento, comercio electrónico y digitalización exportadora.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="videos" class="section">
+      <div class="container">
+        <h2>Videos</h2>
+        <p class="lead">Presentaciones breves sobre qué hacemos y quién hace qué. <!-- TODO: inserta enlaces reales --> </p>
+        <div class="videoGrid" role="list">
+          <div role="listitem" class="ratio">
+            <!-- Ejemplo YouTube: reemplaza src con tu ID de video -->
+            <iframe title="Video 1 LICII" src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div role="listitem" class="ratio">
+            <iframe title="Video 2 LICII" src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div role="listitem" class="ratio">
+            <iframe title="Video 3 LICII" src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="agenda" class="section">
+      <div class="container">
+        <h2>Agenda</h2>
+        <p class="lead">Qué viene y hacia dónde vamos. <!-- Opcional: enlaza Google Calendar público o archivo .ics -->
+          <a href="#" aria-label="Abrir calendario">Abrir calendario</a></p>
+        <div class="timeline" aria-label="línea de tiempo">
+          <div class="titem">
+            <time datetime="2025-11-13">13 nov</time>
+            <div><strong>Apertura LICII</strong> • Presentación del laboratorio y líneas de investigación.</div>
+          </div>
+          <div class="titem">
+            <time datetime="2025-11-20">20 nov</time>
+            <div><strong>Seminario 1</strong> • Nearshoring e impactos regionales.</div>
+          </div>
+          <div class="titem">
+            <time datetime="2025-12-04">4 dic</time>
+            <div><strong>Taller de datos</strong> • Construcción de tableros abiertos.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="container cols">
+        <div class="card" aria-labelledby="contactar">
+          <h2 id="contactar">Contacto</h2>
+          <p>Para colaboraciones, seminarios o datos:</p>
+          <ul>
+            <li>Correo: <a href="mailto:licii@up.edu.mx">licii@up.edu.mx</a></li>
+            <li>WhatsApp: <a href="#">+52 55 0000 0000</a></li>
+            <li>Notion/Repositorio: <a href="#">#</a></li>
+          </ul>
+          <p>
+            <a class="btn" href="mailto:licii@up.edu.mx?subject=Interés%20en%20LICII">Escribir ahora</a>
+          </p>
+        </div>
+        <div class="card" aria-labelledby="integracion">
+          <h2 id="integracion">Integración universitaria</h2>
+          <p>Este sitio puede incrustarse con <code>&lt;iframe&gt;</code> o copiar su HTML al CMS de la universidad. Pesa poco y no requiere scripts externos.</p>
+          <details>
+            <summary>Snippet de incrustación (iframe)</summary>
+            <pre><code>&lt;iframe src="https://tudominio/licii.html" title="LICII" width="100%" height="900" style="border:0;" loading="lazy"&gt;&lt;/iframe&gt;</code></pre>
+          </details>
+        </div>
+        <div class="card" aria-labelledby="licencias">
+          <h2 id="licencias">Apertura y licencias</h2>
+          <p>Salvo donde se indique, contenido bajo licencia CC-BY 4.0. Código MIT. Datos sujetos a sus fuentes.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div>© <span id="y"></span> LICII · México</div>
+      <div><a href="#sobre">Acerca</a> · <a href="#contacto">Contacto</a></div>
+    </div>
+  </footer>
+  <script>
+    // Año dinámico para pie de página
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
