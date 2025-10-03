@@ -17,7 +17,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LICII • Laboratorio de Investigación en Comercio Internacional e Inversiones</title>
-  <meta name="description" content="Apertura del Laboratorio de Investigación en Comercio Internacional e Inversiones (LICII). Investigación aplicada sobre impactos en México.">
+  <meta name="description" content="LICII de la Universidad Panamericana: análisis de impactos, causas y consecuencias del comercio e inversiones en México. Punto de encuentro multidisciplinario para investigación, políticas y formación.">
   <meta name="theme-color" content="#0a2540">
   <style>
     :root{
@@ -42,6 +42,10 @@
     header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:saturate(180%) blur(6px);border-bottom:1px solid var(--line);z-index:50}
     nav{display:flex;align-items:center;gap:12px;justify-content:space-between}
     nav .logo{display:flex;align-items:center;gap:10px;font-weight:800}
+    .logos{display:flex;align-items:center;gap:12px}
+    .logos img{height:32px;width:auto}
+    @media (max-width:600px){.logos img{height:26px}}
+
     nav ul{display:flex;gap:14px;list-style:none;padding:0;margin:0;flex-wrap:wrap}
     nav a{padding:10px 8px;border-radius:8px}
     nav a:focus{outline:2px solid #99caff}
@@ -94,8 +98,11 @@
     <div class="container">
       <nav aria-label="principal">
         <div class="logo" aria-label="LICII">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M6 14c2.5-1.5 4-4 6-4s3.5 2.5 6 4" stroke="currentColor" stroke-width="2" fill="none"/></svg>
-          <span>LICII</span>
+          <div class="logos" role="img" aria-label="Logos Universidad Panamericana y LICII">
+            <img src="logo_up.png" alt="Universidad Panamericana">
+            <img src="logo_licii.png" alt="LICII">
+          </div>
+          <span style="margin-left:6px">LICII</span>
         </div>
         <ul>
           <li><a href="#sobre">Qué es</a></li>
@@ -114,7 +121,7 @@
         <div>
           <span class="pill" aria-label="estado de apertura">Apertura • 13 de noviembre</span>
           <h1>Laboratorio de Investigación en Comercio Internacional e Inversiones</h1>
-          <p class="lead">Investigación aplicada sobre los impactos del comercio y la IED en México. Evidencia, datos abiertos y transferencia de conocimiento para política pública y sector privado.</p>
+          <p class="lead">El <strong>LICII</strong> de la Universidad Panamericana analiza los impactos, causas y consecuencias del comercio internacional y la inversión en México. Punto de encuentro entre mentes con intereses afines para impulsar análisis profesionales y multidisciplinarios que fortalezcan políticas y formen investigadores.</p>
           <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
             <a class="btn" href="#contacto">Sumarte o colaborar</a>
             <a class="btn secondary" href="#agenda">Ver agenda</a>
@@ -133,11 +140,34 @@
       </div>
     </section>
 
+    <section id="presentacion" class="section">
+      <div class="container cols">
+        <article class="card">
+          <h2>Contexto</h2>
+          <p>El comercio internacional y la inversión extranjera han sido claves para el desarrollo económico de México en las últimas décadas. La competencia global, las tensiones comerciales y la revisión del T‑MEC en 2026 plantean retos que requieren una visión propia y fundamentada desde México.</p>
+        </article>
+        <article class="card">
+          <h2>Objetivo</h2>
+          <p>Proyecto impulsado por la Universidad Panamericana para crear un espacio especializado que estudie de manera constante estos temas y sus implicaciones para México.</p>
+          <ul>
+            <li>Crear un espacio de análisis y reflexión permanente.</li>
+            <li>Proponer soluciones y políticas mejor fundamentadas.</li>
+            <li>Ser un puente entre sector público, privado y academia.</li>
+            <li>Formar a jóvenes investigadores capaces de entender la complejidad del comercio global.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2>Visión</h2>
+          <p>No solo referente académico: plataforma para proponer mejores políticas públicas y conectar actores; un entorno ideal para formar investigadores capaces de comprender la complejidad del comercio global.</p>
+        </article>
+      </div>
+    </section>
+
     <section id="sobre" class="section">
       <div class="container cols">
         <article class="card" aria-labelledby="quees">
           <h2 id="quees">Qué es el LICII</h2>
-          <p>El LICII es un laboratorio académico que integra docencia, investigación y vinculación para analizar los efectos del comercio y la inversión extranjera directa en México, con perspectiva internacional y enfoque en impactos locales.</p>
+          <p>El <strong>LICII</strong> de la <strong>Universidad Panamericana</strong> es un laboratorio académico y punto de encuentro que integra docencia, investigación y vinculación para estudiar, con evidencia, las causas, impactos y consecuencias del comercio internacional y la inversión extranjera directa en México, conectando a academia, gobierno y empresas.</p>
         </article>
         <article class="card" aria-labelledby="composicion">
           <h2 id="composicion">Partes integradas</h2>
@@ -157,6 +187,18 @@
             <li>Colaboración con gobierno, academia y empresas</li>
           </ul>
         </article>
+      </div>
+    </section>
+
+    <section id="objetivos" class="section">
+      <div class="container">
+        <h2>Objetivos</h2>
+        <ul>
+          <li>Crear un espacio de análisis y reflexión permanente.</li>
+          <li>Proponer soluciones y políticas mejor fundamentadas.</li>
+          <li>Ser un puente entre el sector público, privado y la academia.</li>
+          <li>Formar a jóvenes investigadores capaces de entender la complejidad del comercio global.</li>
+        </ul>
       </div>
     </section>
 
@@ -207,7 +249,21 @@
         <div class="timeline" aria-label="línea de tiempo">
           <div class="titem">
             <time datetime="2025-11-13">13 nov</time>
-            <div><strong>Apertura LICII</strong> • Presentación del laboratorio y líneas de investigación.</div>
+            <div><strong>Lanzamiento LICII</strong> • Presentación oficial del laboratorio.</div>
+          </div>
+          <div class="titem">
+            <time datetime="2025-11-20">20 nov</time>
+            <div><strong>Seminario 1</strong> • Nearshoring e impactos regionales.</div>
+          </div>
+          <div class="titem">
+            <time datetime="2025-12-04">4 dic</time>
+            <div><strong>Taller de datos</strong> • Construcción de tableros abiertos.</div>
+          </div>
+          <div class="titem">
+            <time datetime="2026-01-01">Próximamente</time>
+            <div><strong>Ciclo T‑MEC 2026</strong> • Conversatorios y análisis rumbo a la revisión.</div>
+          </div>
+        </div>
           </div>
           <div class="titem">
             <time datetime="2025-11-20">20 nov</time>
